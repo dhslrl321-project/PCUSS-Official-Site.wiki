@@ -20,7 +20,7 @@
 1. [Next.js 도입하기 시리즈](https://wonit.tistory.com/365?category=829651)
 2. [styled-components ThemeProvider](https://wonit.tistory.com/366)
 3. [ThemeProvider에서 MediaQuery를 적용하는 2가지 방법](https://wonit.tistory.com/367?category=810583)
-4. [Next.js 에서 styled-components를 적용하기 위한 세팅](#)
+4. [Next.js의 renderPage 함수로 styled-components 오류 방지하기.](#)
 5. [Next.js의 `_document.js` 파일 작성법](#)
 
 
