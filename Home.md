@@ -7,7 +7,7 @@
 
 # 규칙
 
-- [Git/Github Rule](#)
+- [Git/Github Rule](https://github.com/dhslrl321-project/PCUSS-Official-Site/wiki/Git---Github-Roles)
 - [Conventions](#)
 
 # 기술적 성장기
