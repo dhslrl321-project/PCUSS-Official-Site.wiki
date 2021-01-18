@@ -24,9 +24,8 @@
 5. [Next.js의 `_document.js` 로 커스텀 레이아웃 템플릿 설정하기.](https://wonit.tistory.com/370)
 
 
-#### 테스트
-1. [리액트에서 TDD를 적용하는 방법](#)
-2. [Storybook 라이브러리를 활용한 React UI Test 코드 작성 방법](#)
+#### 테스트 전략
+1. [Atomic Design Pattern과 Storybook을 이용해서 Next.js에서 TDD 하는 방법](https://wonit.tistory.com/378)
 
 
 #### SEO
