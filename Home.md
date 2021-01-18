@@ -8,6 +8,7 @@
 # 규칙
 
 - [Git/Github Rule](https://github.com/dhslrl321-project/PCUSS-Official-Site/wiki/Git---Github-Roles)
+- [Gitflow](https://github.com/dhslrl321-project/PCUSS-Official-Site/wiki/Gitflow)
 - [Conventions](#)
 
 # 기술적 성장기
