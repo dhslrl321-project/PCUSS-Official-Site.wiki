@@ -4,19 +4,19 @@
   - features
     - **새로운 기능이 추가되었을 때**
     - features: [기능 & 섹션 명]
-    - ex) `features: [login] 로그인 api 추가`
+    - ex) `#features: [login] 로그인 api 추가`
   - refactor
     - **리팩토링**
     - refactor: [컴포넌트 명]
-    - ex) `refactor: [Header] state 로직 추가`
+    - ex) `#refactor: [Header] state 로직 추가`
   - fix
     - **버그 수정**
     - fix: [fix target | 위치]
-    - ex) `fix: [Image] 렌더링 오류`
+    - ex) `#fix: [Image] 렌더링 오류`
   - add
     - **기존의 기능은 유지되고 새로운 데이터가 추가 혹은 변경 될 때** 
     - add: [data.js target | 위치]
-    - ex) `add: [Interview] 인터뷰 데이터 추가`
+    - ex) `#add: [Interview] 인터뷰 데이터 추가`
   - docs
     - docs: [docs 명]
-    - ex) `docs: [README.mdwn] 설명 추가`
+    - ex) `#docs: [README.mdwn] 설명 추가`
