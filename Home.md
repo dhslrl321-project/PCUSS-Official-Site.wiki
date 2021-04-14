@@ -31,5 +31,9 @@
 
 #### Microservice Architecture
 
-1. []()
-1. []()
+1. [클라우드 네이티브 아키텍쳐란?](https://wonit.tistory.com/486?category=854727)
+2. [Monolithic vs SOA vs Microservice](https://wonit.tistory.com/487?category=854727)
+3. [마이크로서비스에 대해서 더 자세하게 알아보자](https://wonit.tistory.com/488?category=854727)
+4. [MSA의 핵심 구성 요소 - API Gateway 패턴](https://wonit.tistory.com/489?category=854727)
+5. [MSA의 핵심 구성 요소 - Service Mesh](https://wonit.tistory.com/490?category=854727)
+6. [MSA의 핵심 구성 요소 - Message Queuing](https://wonit.tistory.com/491?category=854727)
