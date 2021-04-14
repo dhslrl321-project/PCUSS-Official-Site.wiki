@@ -28,6 +28,15 @@
 #### 테스트 전략
 1. [Atomic Design Pattern과 Storybook을 이용해서 Next.js에서 TDD 하는 방법](https://wonit.tistory.com/378)
 
+#### Spring Data JPA
+
+1. [Spring Data JPA의 기본과 프로젝트 생성](https://wonit.tistory.com/464)
+2. [JPA의 기본 어노테이션들](https://wonit.tistory.com/465)
+3. [매핑 테이블과 연관관계 매핑하기](https://wonit.tistory.com/466)
+4. [공통 인터페이스 기능](https://wonit.tistory.com/469)
+5. [사용자 정의 쿼리 이용하는 방법](https://wonit.tistory.com/470)
+6. [페이징과 정렬](https://wonit.tistory.com/483)
+7. [Auditing](https://wonit.tistory.com/484)
 
 #### Microservice Architecture
 
