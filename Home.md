@@ -1,8 +1,9 @@
 # Welcome to the wiki of PCU-CyberSecurity-Web-Page
 
-# Team
+# Developers
 
 - [장원익](#)
+- [허혜진](#)
 - [최재웅](#)
 
 # 규칙
